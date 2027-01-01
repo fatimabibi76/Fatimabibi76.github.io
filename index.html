@@ -6,49 +6,80 @@
 <title>Fatima Bibi | BS Artificial Intelligence</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#050505;color:#fff;line-height:1.6}
-nav{position:fixed;top:0;width:100%;background:#000;border-bottom:1px solid #222;padding:14px 20px;display:flex;justify-content:space-between;z-index:10}
-nav b{color:#00e5ff}
-nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
-section{padding:90px 20px 50px;max-width:900px;margin:auto}
-.hero{text-align:center;padding-top:130px}
-.hero h1{font-size:44px}
+html{scroll-behavior:smooth}
+body{background:#050505;color:#fff;line-height:1.7}
+nav{position:fixed;top:0;width:100%;background:#000;border-bottom:1px solid #1c1c1c;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;z-index:10}
+nav b{font-size:18px;letter-spacing:1px}
+nav b span{color:#00e5ff}
+nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:#00e5ff}
+section{padding:80px 22px 40px;max-width:920px;margin:auto}
+.hero{text-align:center;padding-top:150px;padding-bottom:70px}
+.badge{display:inline-block;border:1px solid #00e5ff;color:#00e5ff;padding:6px 16px;border-radius:30px;font-size:13px;letter-spacing:1px;margin-bottom:22px}
+.hero h1{font-size:52px;line-height:1.15}
 .hero h1 span{color:#00e5ff}
-#typing{color:#00e5ff;font-size:20px;min-height:32px;margin:10px 0}
-.hero p{color:#bbb}
-.btn{display:inline-block;margin:18px 6px;padding:12px 22px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px}
+#typing{color:#00e5ff;font-size:20px;min-height:34px;margin:14px 0}
+.hero p{color:#aaa;max-width:620px;margin:auto}
+.btn{display:inline-block;margin:24px 6px 0;padding:13px 28px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px;font-size:15px}
 .btn.fill{background:#00e5ff;color:#000;font-weight:bold}
-h2{font-size:30px;margin-bottom:20px}
+.label{color:#00e5ff;font-size:13px;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:32px;margin:6px 0 24px}
 h2 span{color:#00e5ff}
-.card{background:#101010;border:1px solid #222;border-radius:14px;padding:20px;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card h3{color:#00e5ff;margin-bottom:6px}
-.card p{color:#bbb;font-size:15px}
-pre{background:#000;border:1px solid #222;border-left:3px solid #00e5ff;padding:18px;border-radius:10px;overflow-x:auto;color:#00e5ff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.card{background:#0d0d0d;border:1px solid #1f1f1f;border-radius:14px;padding:24px;margin-bottom:16px;transition:.3s}
+.card:hover{border-color:#00e5ff}
+.card h3{color:#00e5ff;margin-bottom:8px;font-size:18px}
+.card p{color:#aaa;font-size:15px}
+.stat{text-align:center}
+.stat b{font-size:30px;color:#00e5ff;display:block}
+.stat span{color:#aaa;font-size:14px}
+pre{background:#000;border:1px solid #1f1f1f;border-left:3px solid #00e5ff;padding:20px;border-radius:10px;overflow-x:auto;color:#00e5ff;font-size:15px}
 ul{list-style:none}
-li{padding:8px 0;border-bottom:1px solid #222;color:#ddd}
-#gameBox{position:relative;height:300px;background:#000;border:1px solid #222;border-radius:14px;overflow:hidden}
-#star{position:absolute;font-size:38px;background:none;border:none;cursor:pointer;display:none}
-button.play{background:#00e5ff;color:#000;border:none;padding:12px 24px;border-radius:30px;font-weight:bold;cursor:pointer}
-.quiz button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;background:#101010;color:#fff;border:1px solid #333;border-radius:10px;cursor:pointer}
-footer{text-align:center;padding:30px;color:#777;border-top:1px solid #222}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}nav a{margin-left:8px;font-size:12px}}
+li{padding:10px 0;border-bottom:1px solid #1c1c1c;color:#ddd}
+li:last-child{border-bottom:none}
+.tag{display:inline-block;border:1px solid #333;color:#ccc;padding:4px 12px;border-radius:20px;font-size:13px;margin:10px 6px 0 0}
+a.link{color:#00e5ff;text-decoration:none}
+footer{text-align:center;padding:34px 20px;color:#666;border-top:1px solid #1c1c1c;font-size:14px}
+@media(max-width:650px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:38px}nav a{margin-left:10px;font-size:12px}}
 </style>
 </head>
 <body>
-<nav><b>Fatima Bibi</b><div><a href="#about">About</a><a href="#subjects">Subjects</a><a href="#skills">Skills</a><a href="#game">Game</a></div></nav>
+
+<nav>
+<b>Fatima <span>Bibi</span></b>
+<div>
+<a href="#about">About</a>
+<a href="#subjects">Subjects</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
 
 <section class="hero">
+<div class="badge">BS ARTIFICIAL INTELLIGENCE &bull; FIRST SEMESTER</div>
 <h1>Fatima <span>Bibi</span></h1>
 <div id="typing"></div>
-<p>BS Artificial Intelligence, First Semester<br>Islamia University Bahawalpur, Rahim Yar Khan Campus</p>
-<a class="btn fill" href="#about">Explore My Work</a>
-<a class="btn" href="#game">Play Game</a>
+<p>Student of Artificial Intelligence at Islamia University Bahawalpur, Rahim Yar Khan Campus. Currently learning programming with Python and building my foundation in technology.</p>
+<a class="btn fill" href="#subjects">View Subjects</a>
+<a class="btn" href="#contact">Contact</a>
+</section>
+
+<section>
+<div class="grid3">
+<div class="card stat"><b>1st</b><span>Semester</span></div>
+<div class="card stat"><b>6</b><span>Subjects</span></div>
+<div class="card stat"><b>BSAI</b><span>Degree Program</span></div>
+</div>
 </section>
 
 <section id="about">
+<div class="label">Introduction</div>
 <h2>About <span>Me</span></h2>
-<div class="card"><p>I am a first semester student of BS Artificial Intelligence. I am learning programming with Python and I am interested in how computers can learn and think like humans.</p></div>
+<div class="card">
+<p>I am a first semester student of BS Artificial Intelligence. My interest is in understanding how computers can learn, reason and solve problems. I am currently learning the fundamentals of programming with Python, along with the mathematics and psychology behind intelligent systems.</p>
+</div>
 <pre>name = "Fatima Bibi"
 degree = "BS Artificial Intelligence"
 semester = 1
@@ -56,48 +87,89 @@ university = "IUB Rahim Yar Khan Campus"
 print(name)</pre>
 </section>
 
+<section id="education">
+<div class="label">Education</div>
+<h2>My <span>Education</span></h2>
+<div class="card">
+<h3>BS Artificial Intelligence</h3>
+<p>Islamia University Bahawalpur, Rahim Yar Khan Campus<br>First Semester, currently enrolled</p>
+</div>
+</section>
+
 <section id="subjects">
+<div class="label">Coursework</div>
 <h2>My <span>Subjects</span></h2>
 <div class="grid">
-<div class="card"><h3>Fundamentals of Programming</h3><p>Learning Python, variables and basic programs.</p></div>
-<div class="card"><h3>ICT</h3><p>Computer basics, internet and technology.</p></div>
-<div class="card"><h3>Calculus</h3><p>Mathematics of change, used in AI.</p></div>
-<div class="card"><h3>Quantitative Reasoning</h3><p>Numbers, logic and problem solving.</p></div>
-<div class="card"><h3>Functional English</h3><p>Reading, writing and communication skills.</p></div>
-<div class="card"><h3>Psychology</h3><p>How the human mind works. AI is inspired by the human brain.</p></div>
+<div class="card"><h3>Fundamentals of Programming</h3><p>Programming concepts and problem solving using Python, including variables and basic programs.</p></div>
+<div class="card"><h3>ICT</h3><p>Information and communication technology, computer systems and the internet.</p></div>
+<div class="card"><h3>Calculus</h3><p>The mathematics of change, an essential foundation for artificial intelligence.</p></div>
+<div class="card"><h3>Quantitative Reasoning</h3><p>Numerical reasoning, logic and analytical problem solving.</p></div>
+<div class="card"><h3>Functional English</h3><p>Academic reading, writing and professional communication skills.</p></div>
+<div class="card"><h3>Psychology</h3><p>The study of the human mind and behaviour, which inspires how AI systems are designed.</p></div>
 </div>
 </section>
 
 <section id="skills">
+<div class="label">Abilities</div>
 <h2>My <span>Skills</span></h2>
 <div class="grid">
-<div class="card"><h3>I Know</h3><ul><li>Python (Basic)</li><li>Video Editing (Basic)</li><li>GitHub</li><li>Computer Fundamentals</li></ul></div>
-<div class="card"><h3>I Am Learning</h3><ul><li>Artificial Intelligence</li><li>HTML</li><li>CSS</li><li>Web Development</li></ul></div>
-</div>
-</section>
-
-<section id="game">
-<h2>Tap The <span>Star</span></h2>
 <div class="card">
-<p>Score: <b id="score">0</b> &nbsp; Time: <b id="time">20</b></p><br>
-<div id="gameBox"><button id="star">⭐</button></div><br>
-<button class="play" onclick="startGame()">Start Game</button>
-<p id="result"></p>
+<h3>Current Skills</h3>
+<ul>
+<li>Python (Basic)</li>
+<li>Video Editing (Basic)</li>
+<li>GitHub</li>
+<li>Computer Fundamentals</li>
+</ul>
 </div>
-</section>
-
-<section class="quiz">
-<h2>Quiz About <span>Me</span></h2>
 <div class="card">
-<p><b>Which degree is Fatima studying?</b></p>
-<button onclick="ans(this,false)">BS Computer Science</button>
-<button onclick="ans(this,true)">BS Artificial Intelligence</button>
-<button onclick="ans(this,false)">BS Mathematics</button>
-<p id="quizResult"></p>
+<h3>Currently Learning</h3>
+<ul>
+<li>Artificial Intelligence</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>Web Development</li>
+</ul>
+</div>
 </div>
 </section>
 
-<footer>Fatima Bibi | BS Artificial Intelligence | IUB Rahim Yar Khan Campus</footer>
+<section id="projects">
+<div class="label">Work</div>
+<h2>My <span>Projects</span></h2>
+<div class="card">
+<h3>Personal Portfolio Website</h3>
+<p>A personal portfolio website designed and published online using GitHub Pages. It presents my education, subjects, skills and projects.</p>
+<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span>
+</div>
+<div class="card">
+<h3>Python Basics</h3>
+<p>Basic Python programs written during my Fundamentals of Programming course, using variables and print statements.</p>
+<span class="tag">Python</span><span class="tag">Programming</span>
+</div>
+<div class="card">
+<h3>Video Editing</h3>
+<p>Basic video editing practice, including trimming clips and arranging content.</p>
+<span class="tag">Video Editing</span>
+</div>
+</section>
+
+<section id="contact">
+<div class="label">Get In Touch</div>
+<h2>Contact <span>Me</span></h2>
+<div class="card">
+<ul>
+<li><b>Name:</b> Fatima Bibi</li>
+<li><b>Degree:</b> BS Artificial Intelligence, First Semester</li>
+<li><b>University:</b> Islamia University Bahawalpur, Rahim Yar Khan Campus</li>
+<li><b>Location:</b> Rahim Yar Khan, Pakistan</li>
+<li><b>GitHub:</b> <a class="link" href="https://github.com/fatimabibi76">github.com/fatimabibi76</a></li>
+<li><b>Website:</b> <a class="link" href="https://fatimabibi76.github.io">fatimabibi76.github.io</a></li>
+</ul>
+</div>
+</section>
+
+<footer>Fatima Bibi &bull; BS Artificial Intelligence &bull; Islamia University Bahawalpur, Rahim Yar Khan Campus</footer>
 
 <script>
 const words=["BS Artificial Intelligence Student","Learning Python","Future AI Developer"];
@@ -105,38 +177,11 @@ let w=0,i=0,del=false;
 function type(){
   let word=words[w];
   document.getElementById("typing").textContent=word.substring(0,i);
-  if(!del){i++;if(i>word.length){del=true;setTimeout(type,1200);return;}}
+  if(!del){i++;if(i>word.length){del=true;setTimeout(type,1300);return;}}
   else{i--;if(i==0){del=false;w=(w+1)%words.length;}}
   setTimeout(type,del?40:80);
 }
 type();
-
-let score=0,time=20,timer;
-const star=document.getElementById("star"),box=document.getElementById("gameBox");
-function moveStar(){
-  star.style.left=Math.random()*(box.clientWidth-50)+"px";
-  star.style.top=Math.random()*(box.clientHeight-50)+"px";
-}
-function startGame(){
-  score=0;time=20;
-  document.getElementById("score").textContent=0;
-  document.getElementById("time").textContent=20;
-  document.getElementById("result").textContent="";
-  star.style.display="block";moveStar();
-  clearInterval(timer);
-  timer=setInterval(()=>{
-    time--;document.getElementById("time").textContent=time;
-    if(time<=0){clearInterval(timer);star.style.display="none";
-      document.getElementById("result").textContent="Game Over! Your Score: "+score;}
-  },1000);
-}
-star.onclick=function(){
-  score++;document.getElementById("score").textContent=score;moveStar();
-};
-function ans(btn,correct){
-  document.getElementById("quizResult").textContent=correct?"Correct! Well done.":"Wrong, try again.";
-  btn.style.borderColor=correct?"#00e5ff":"red";
-}
 </script>
 </body>
 </html>
