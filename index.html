@@ -3,53 +3,140 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fatima Bibi | Portfolio</title>
+<title>Fatima Bibi | BS Artificial Intelligence</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#f4f6f8;color:#222}
-header{background:#0f2a43;color:white;text-align:center;padding:60px 20px}
-header h1{margin:0;font-size:42px}
-header p{color:#cfe0ee;font-size:18px}
-section{max-width:900px;margin:30px auto;background:white;padding:30px;border-radius:12px}
-h2{color:#0f2a43;border-bottom:3px solid #1b7f79;padding-bottom:8px}
-.cards{display:flex;flex-wrap:wrap;gap:15px}
-.card{flex:1;min-width:180px;background:#eef4f7;padding:20px;border-radius:10px;text-align:center;font-weight:bold}
-footer{text-align:center;padding:25px;color:#555}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050505;color:#fff;line-height:1.6}
+nav{position:fixed;top:0;width:100%;background:#000;border-bottom:1px solid #222;padding:14px 20px;display:flex;justify-content:space-between;z-index:10}
+nav b{color:#00e5ff}
+nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
+section{padding:90px 20px 50px;max-width:900px;margin:auto}
+.hero{text-align:center;padding-top:130px}
+.hero h1{font-size:44px}
+.hero h1 span{color:#00e5ff}
+#typing{color:#00e5ff;font-size:20px;min-height:32px;margin:10px 0}
+.hero p{color:#bbb}
+.btn{display:inline-block;margin:18px 6px;padding:12px 22px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px}
+.btn.fill{background:#00e5ff;color:#000;font-weight:bold}
+h2{font-size:30px;margin-bottom:20px}
+h2 span{color:#00e5ff}
+.card{background:#101010;border:1px solid #222;border-radius:14px;padding:20px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card h3{color:#00e5ff;margin-bottom:6px}
+.card p{color:#bbb;font-size:15px}
+pre{background:#000;border:1px solid #222;border-left:3px solid #00e5ff;padding:18px;border-radius:10px;overflow-x:auto;color:#00e5ff}
+ul{list-style:none}
+li{padding:8px 0;border-bottom:1px solid #222;color:#ddd}
+#gameBox{position:relative;height:300px;background:#000;border:1px solid #222;border-radius:14px;overflow:hidden}
+#star{position:absolute;font-size:38px;background:none;border:none;cursor:pointer;display:none}
+button.play{background:#00e5ff;color:#000;border:none;padding:12px 24px;border-radius:30px;font-weight:bold;cursor:pointer}
+.quiz button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;background:#101010;color:#fff;border:1px solid #333;border-radius:10px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #222}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}nav a{margin-left:8px;font-size:12px}}
 </style>
 </head>
 <body>
-<header>
-<h1>Fatima Bibi</h1>
-<p>Artificial Intelligence Student</p>
-<p>1st Semester | Islamia University, Rahim Yar Khan</p>
-</header>
-<section>
-<h2>About Me</h2>
-<p>I am a student of Artificial Intelligence with a strong interest in technology, programming and problem solving. I am currently building my foundation in computer science and exploring how intelligent systems can be used to solve real world problems.</p>
+<nav><b>Fatima Bibi</b><div><a href="#about">About</a><a href="#subjects">Subjects</a><a href="#skills">Skills</a><a href="#game">Game</a></div></nav>
+
+<section class="hero">
+<h1>Fatima <span>Bibi</span></h1>
+<div id="typing"></div>
+<p>BS Artificial Intelligence, First Semester<br>Islamia University Bahawalpur, Rahim Yar Khan Campus</p>
+<a class="btn fill" href="#about">Explore My Work</a>
+<a class="btn" href="#game">Play Game</a>
 </section>
-<section>
-<h2>My Skills</h2>
-<div class="cards">
-<div class="card">HTML</div>
-<div class="card">CSS</div>
-<div class="card">Problem Solving</div>
-<div class="card">Computer Fundamentals</div>
+
+<section id="about">
+<h2>About <span>Me</span></h2>
+<div class="card"><p>I am a first semester student of BS Artificial Intelligence. I am learning programming with Python and I am interested in how computers can learn and think like humans.</p></div>
+<pre>name = "Fatima Bibi"
+degree = "BS Artificial Intelligence"
+semester = 1
+university = "IUB Rahim Yar Khan Campus"
+print(name)</pre>
+</section>
+
+<section id="subjects">
+<h2>My <span>Subjects</span></h2>
+<div class="grid">
+<div class="card"><h3>Fundamentals of Programming</h3><p>Learning Python, variables and basic programs.</p></div>
+<div class="card"><h3>ICT</h3><p>Computer basics, internet and technology.</p></div>
+<div class="card"><h3>Calculus</h3><p>Mathematics of change, used in AI.</p></div>
+<div class="card"><h3>Quantitative Reasoning</h3><p>Numbers, logic and problem solving.</p></div>
+<div class="card"><h3>Functional English</h3><p>Reading, writing and communication skills.</p></div>
+<div class="card"><h3>Psychology</h3><p>How the human mind works. AI is inspired by the human brain.</p></div>
 </div>
 </section>
-<section>
-<h2>My Interests</h2>
-<div class="cards">
-<div class="card">Artificial Intelligence</div>
-<div class="card">Web Development</div>
-<div class="card">Programming</div>
-<div class="card">Mathematics</div>
+
+<section id="skills">
+<h2>My <span>Skills</span></h2>
+<div class="grid">
+<div class="card"><h3>I Know</h3><ul><li>Python (Basic)</li><li>Video Editing (Basic)</li><li>GitHub</li><li>Computer Fundamentals</li></ul></div>
+<div class="card"><h3>I Am Learning</h3><ul><li>Artificial Intelligence</li><li>HTML</li><li>CSS</li><li>Web Development</li></ul></div>
 </div>
 </section>
-<section>
-<h2>My Goal</h2>
-<p>My goal is to become a skilled AI professional who can design useful, ethical and intelligent technology for society.</p>
+
+<section id="game">
+<h2>Tap The <span>Star</span></h2>
+<div class="card">
+<p>Score: <b id="score">0</b> &nbsp; Time: <b id="time">20</b></p><br>
+<div id="gameBox"><button id="star">⭐</button></div><br>
+<button class="play" onclick="startGame()">Start Game</button>
+<p id="result"></p>
+</div>
 </section>
-<footer>
-<p>© 2027 Fatima Bibi | Portfolio Assignment</p>
-</footer>
+
+<section class="quiz">
+<h2>Quiz About <span>Me</span></h2>
+<div class="card">
+<p><b>Which degree is Fatima studying?</b></p>
+<button onclick="ans(this,false)">BS Computer Science</button>
+<button onclick="ans(this,true)">BS Artificial Intelligence</button>
+<button onclick="ans(this,false)">BS Mathematics</button>
+<p id="quizResult"></p>
+</div>
+</section>
+
+<footer>Fatima Bibi | BS Artificial Intelligence | IUB Rahim Yar Khan Campus</footer>
+
+<script>
+const words=["BS Artificial Intelligence Student","Learning Python","Future AI Developer"];
+let w=0,i=0,del=false;
+function type(){
+  let word=words[w];
+  document.getElementById("typing").textContent=word.substring(0,i);
+  if(!del){i++;if(i>word.length){del=true;setTimeout(type,1200);return;}}
+  else{i--;if(i==0){del=false;w=(w+1)%words.length;}}
+  setTimeout(type,del?40:80);
+}
+type();
+
+let score=0,time=20,timer;
+const star=document.getElementById("star"),box=document.getElementById("gameBox");
+function moveStar(){
+  star.style.left=Math.random()*(box.clientWidth-50)+"px";
+  star.style.top=Math.random()*(box.clientHeight-50)+"px";
+}
+function startGame(){
+  score=0;time=20;
+  document.getElementById("score").textContent=0;
+  document.getElementById("time").textContent=20;
+  document.getElementById("result").textContent="";
+  star.style.display="block";moveStar();
+  clearInterval(timer);
+  timer=setInterval(()=>{
+    time--;document.getElementById("time").textContent=time;
+    if(time<=0){clearInterval(timer);star.style.display="none";
+      document.getElementById("result").textContent="Game Over! Your Score: "+score;}
+  },1000);
+}
+star.onclick=function(){
+  score++;document.getElementById("score").textContent=score;moveStar();
+};
+function ans(btn,correct){
+  document.getElementById("quizResult").textContent=correct?"Correct! Well done.":"Wrong, try again.";
+  btn.style.borderColor=correct?"#00e5ff":"red";
+}
+</script>
 </body>
 </html>
