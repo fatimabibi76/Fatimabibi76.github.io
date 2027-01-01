@@ -1,226 +1,97 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fatima Bibi | BS Artificial Intelligence</title>
-<meta name="description" content="Fatima Bibi, BS Artificial Intelligence student at Islamia University Bahawalpur, Rahim Yar Khan Campus.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-html{scroll-behavior:smooth}
-body{background:#050505;color:#fff;line-height:1.7}
-#progress{position:fixed;top:0;left:0;height:3px;background:#00e5ff;width:0;z-index:20}
-nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,.92);border-bottom:1px solid #1c1c1c;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;z-index:10}
-nav b{font-size:18px;letter-spacing:1px}
-nav b span{color:#00e5ff}
-nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
-nav a:hover{color:#00e5ff}
-section{padding:80px 22px 40px;max-width:920px;margin:auto}
-.hero{text-align:center;padding-top:150px;padding-bottom:70px}
-.badge{display:inline-block;border:1px solid #00e5ff;color:#00e5ff;padding:6px 16px;border-radius:30px;font-size:13px;letter-spacing:1px;margin-bottom:22px}
-.hero h1{font-size:52px;line-height:1.15}
-.hero h1 span{color:#00e5ff}
-#typing{color:#00e5ff;font-size:20px;min-height:34px;margin:14px 0}
-.hero p{color:#aaa;max-width:620px;margin:auto}
-.btn{display:inline-block;margin:24px 6px 0;padding:13px 28px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px;font-size:15px}
-.btn.fill{background:#00e5ff;color:#000;font-weight:bold}
-.label{color:#00e5ff;font-size:13px;letter-spacing:3px;text-transform:uppercase}
-h2{font-size:32px;margin:6px 0 24px}
-h2 span{color:#00e5ff}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
-.card{background:#0d0d0d;border:1px solid #1f1f1f;border-radius:14px;padding:24px;margin-bottom:16px;transition:.3s}
-.card:hover{border-color:#00e5ff;transform:translateY(-3px)}
-.card h3{color:#00e5ff;margin-bottom:8px;font-size:18px}
-.card p{color:#aaa;font-size:15px}
-.stat{text-align:center}
-.stat b{font-size:30px;color:#00e5ff;display:block}
-.stat span{color:#aaa;font-size:14px}
-pre{background:#000;border:1px solid #1f1f1f;border-left:3px solid #00e5ff;padding:20px;border-radius:10px;overflow-x:auto;color:#00e5ff;font-size:15px}
-ul{list-style:none}
-li{padding:10px 0;border-bottom:1px solid #1c1c1c;color:#ddd}
-li:last-child{border-bottom:none}
-.tag{display:inline-block;border:1px solid #333;color:#ccc;padding:6px 14px;border-radius:20px;font-size:14px;margin:6px 6px 0 0}
-.tag:hover{border-color:#00e5ff;color:#00e5ff}
-a.link{color:#00e5ff;text-decoration:none}
-.reveal{opacity:0;transform:translateY(24px);transition:.7s}
-.reveal.show{opacity:1;transform:none}
-#topBtn{position:fixed;right:18px;bottom:18px;background:#00e5ff;color:#000;border:none;width:46px;height:46px;border-radius:50%;font-size:20px;font-weight:bold;cursor:pointer;display:none;z-index:15}
-footer{text-align:center;padding:34px 20px;color:#666;border-top:1px solid #1c1c1c;font-size:14px}
-@media(max-width:650px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:38px}nav a{margin-left:10px;font-size:12px}}
-</style>
-</head>
-<body>
-<div id="progress"></div>
-
-<nav>
-<b>Fatima <span>Bibi</span></b>
-<div>
-<a href="#about">About</a>
-<a href="#subjects">Subjects</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
-
-<section class="hero">
-<div class="badge">BS ARTIFICIAL INTELLIGENCE &bull; FIRST SEMESTER</div>
-<h1>Fatima <span>Bibi</span></h1>
-<div id="typing"></div>
-<p>Student of Artificial Intelligence at Islamia University Bahawalpur, Rahim Yar Khan Campus. Currently learning programming with Python and building my foundation in technology.</p>
-<a class="btn fill" href="#subjects">View Subjects</a>
-<a class="btn" href="#contact">Contact</a>
-</section>
-
-<section class="reveal">
-<div class="grid3">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatima Bibi | BS AI</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}html{scroll-behavior:smooth}
+body{background:#050505;color:#fff;line-height:1.7;overflow-x:hidden}#s{position:fixed;inset:0;z-index:-1}
+nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,.92);padding:15px;display:flex;justify-content:space-between;z-index:9}
+nav b span{color:#00e5ff}nav a{color:#ccc;text-decoration:none;margin-left:9px;font-size:12px}
+section{padding:60px 20px 20px;max-width:900px;margin:auto}.hero{text-align:center;padding-top:120px}
+.badge{border:1px solid #00e5ff;color:#00e5ff;padding:6px 14px;border-radius:30px;font-size:11px;letter-spacing:2px}
+h1{font-size:45px;line-height:1.15;margin-top:20px}.g{background:linear-gradient(90deg,#00e5ff,#448aff,#7c4dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#t{color:#00e5ff;font-size:19px;min-height:32px;margin:12px}.hero p{color:#bbb;max-width:600px;margin:auto}
+.btn{display:inline-block;margin:22px 5px 0;padding:13px 26px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px}
+.fill{background:linear-gradient(90deg,#00b0ff,#7c4dff);color:#fff;border:none;font-weight:bold}
+.pill{display:inline-block;border:1px solid #263238;padding:9px 15px;border-radius:30px;margin:5px;font-size:14px}
+.orbit{position:relative;width:225px;height:225px;margin:38px auto 8px}
+.ring{position:absolute;inset:0;border:1px dashed #37474f;border-radius:50%;animation:spin 24s linear infinite}
+.r2{inset:32px;animation-duration:15s;animation-direction:reverse}
+.planet{position:absolute;left:50%;top:50%;width:100px;height:100px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 32% 30%,#80d8ff,#2979ff 55%,#311b92);box-shadow:0 0 45px #2979ff}
+.moon{position:absolute;width:16px;height:16px;border-radius:50%;background:#7c4dff;top:6px;left:50%}
+.m2{width:11px;height:11px;background:#00e5ff;top:auto;bottom:20px;left:16px}
+@keyframes spin{to{transform:rotate(360deg)}}.q{color:#90caf9;font-style:italic}
+.label{color:#00e5ff;font-size:12px;letter-spacing:3px;text-align:center}
+h2{font-size:31px;text-align:center;margin:6px 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px}
+.card{background:rgba(255,255,255,.045);border:1px solid #20303a;border-radius:18px;padding:22px;margin-bottom:15px}
+.card:hover{border-color:#00e5ff}.card h3{color:#00e5ff}.card p{color:#bbb;font-size:15px}
+.stat{text-align:center}.stat b{font-size:29px;color:#00e5ff;display:block}.stat span{color:#aaa;font-size:14px}
+pre{background:#000;border:1px solid #00e5ff;border-radius:16px;padding:18px;overflow-x:auto;color:#b3e5fc;font-size:14px}
+.tl{border-left:2px solid #263238;margin-left:8px;padding-left:24px}.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-33px;top:27px;width:14px;height:14px;border-radius:50%;background:#00e5ff}
+.skill{text-align:center;border:1px solid #20303a;border-radius:16px;padding:15px;margin-bottom:11px}
+.sub{text-align:center;color:#00e5ff;font-size:18px;margin:20px 0 13px}
+.proj{padding:0;overflow:hidden}.pt{height:95px;background:linear-gradient(120deg,#00b0ff,#7c4dff)}.pb{padding:20px}
+.tag{border:1px solid #37474f;color:#b3e5fc;padding:4px 12px;border-radius:20px;font-size:13px;margin-right:5px}
+li{padding:10px 0;border-bottom:1px solid #1c1c1c;list-style:none;color:#ddd}.link{color:#00e5ff;text-decoration:none}
+.center{text-align:center}footer{text-align:center;padding:30px;color:#777;border-top:1px solid #1c1c1c}
+@media(max-width:650px){.grid,.grid3{grid-template-columns:1fr}h1{font-size:36px}nav a{margin-left:6px;font-size:11px}}
+</style></head><body><canvas id="s"></canvas>
+<nav><b>FATIMA<span>.BIBI</span></b><div><a href="#a">About</a><a href="#sub">Subjects</a><a href="#sk">Skills</a><a href="#pr">Projects</a><a href="#c">Contact</a></div></nav>
+<section class="hero"><span class="badge">BS ARTIFICIAL INTELLIGENCE &bull; FIRST SEMESTER</span>
+<h1>Hello, I'm<br><span class="g">Fatima Bibi</span></h1><div id="t"></div>
+<p>A BS Artificial Intelligence student who enjoys learning how computers can think, learn and solve problems.</p>
+<a class="btn fill" href="#pr">Explore My Work</a><a class="btn" href="#c">Contact Me</a>
+<div style="margin-top:24px"><span class="pill">BS AI Student</span><span class="pill">Islamia University Bahawalpur</span><span class="pill">Rahim Yar Khan Campus</span><span class="pill">Rahim Yar Khan, Pakistan</span></div>
+<div class="orbit"><div class="ring"><div class="moon"></div></div><div class="ring r2"><div class="moon m2"></div></div><div class="planet"></div></div>
+<p class="q">"Learning today, building intelligent technology tomorrow."</p></section>
+<section><div class="grid3">
 <div class="card stat"><b>1st</b><span>Semester</span></div>
 <div class="card stat"><b>6</b><span>Subjects</span></div>
-<div class="card stat"><b>BSAI</b><span>Degree Program</span></div>
-</div>
-</section>
-
-<section id="about" class="reveal">
-<div class="label">Introduction</div>
-<h2>About <span>Me</span></h2>
-<div class="card">
-<p>I am a first semester student of BS Artificial Intelligence. My interest is in understanding how computers can learn, reason and solve problems. I am currently learning the fundamentals of programming with Python, along with the mathematics and psychology behind intelligent systems.</p>
-</div>
-<pre>name = "Fatima Bibi"
-degree = "BS Artificial Intelligence"
-semester = 1
-university = "IUB Rahim Yar Khan Campus"
-print(name)</pre>
-</section>
-
-<section id="education" class="reveal">
-<div class="label">Education</div>
-<h2>My <span>Education</span></h2>
-<div class="card">
-<h3>BS Artificial Intelligence</h3>
-<p>Islamia University Bahawalpur, Rahim Yar Khan Campus<br>First Semester, currently enrolled</p>
-</div>
-</section>
-
-<section id="subjects" class="reveal">
-<div class="label">Coursework</div>
-<h2>My <span>Subjects</span></h2>
-<div class="grid">
-<div class="card"><h3>Fundamentals of Programming</h3><p>Programming concepts and problem solving using Python, including variables and basic programs.</p></div>
-<div class="card"><h3>ICT</h3><p>Information and communication technology, computer systems and the internet.</p></div>
-<div class="card"><h3>Calculus</h3><p>The mathematics of change, an essential foundation for artificial intelligence.</p></div>
-<div class="card"><h3>Quantitative Reasoning</h3><p>Numerical reasoning, logic and analytical problem solving.</p></div>
-<div class="card"><h3>Functional English</h3><p>Academic reading, writing and professional communication skills.</p></div>
-<div class="card"><h3>Psychology</h3><p>The study of the human mind and behaviour, which inspires how AI systems are designed.</p></div>
-</div>
-</section>
-
-<section id="skills" class="reveal">
-<div class="label">Abilities</div>
-<h2>My <span>Skills</span></h2>
-<div class="grid">
-<div class="card">
-<h3>Current Skills</h3>
-<ul>
-<li>Python (Basic)</li>
-<li>Video Editing (Basic)</li>
-<li>GitHub</li>
-<li>Computer Fundamentals</li>
-</ul>
-</div>
-<div class="card">
-<h3>Currently Learning</h3>
-<ul>
-<li>Artificial Intelligence</li>
-<li>HTML</li>
-<li>CSS</li>
-<li>Web Development</li>
-</ul>
-</div>
-</div>
-<div class="card">
-<h3>Interests</h3>
-<span class="tag">Artificial Intelligence</span>
-<span class="tag">Programming</span>
-<span class="tag">Technology</span>
-<span class="tag">Video Editing</span>
-<span class="tag">Psychology</span>
-</div>
-</section>
-
-<section id="projects" class="reveal">
-<div class="label">Work</div>
-<h2>My <span>Projects</span></h2>
-<div class="card">
-<h3>Personal Portfolio Website</h3>
-<p>A personal portfolio website designed and published online using GitHub Pages. It presents my education, subjects, skills and projects.</p>
-<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span>
-</div>
-<div class="card">
-<h3>Python Basics</h3>
-<p>Basic Python programs written during my Fundamentals of Programming course, using variables and print statements.</p>
-<span class="tag">Python</span><span class="tag">Programming</span>
-</div>
-<div class="card">
-<h3>Video Editing</h3>
-<p>Basic video editing practice, including trimming clips and arranging content.</p>
-<span class="tag">Video Editing</span>
-</div>
-</section>
-
-<section id="goals" class="reveal">
-<div class="label">Future</div>
-<h2>My <span>Goals</span></h2>
-<div class="grid3">
-<div class="card"><h3>Strong Programming</h3><p>Build a strong foundation in Python and problem solving during my first year.</p></div>
-<div class="card"><h3>Understand AI</h3><p>Learn how artificial intelligence works, step by step, from the basics.</p></div>
-<div class="card"><h3>AI Developer</h3><p>Work towards becoming an AI developer who builds useful technology for people.</p></div>
-</div>
-</section>
-
-<section id="contact" class="reveal">
-<div class="label">Get In Touch</div>
-<h2>Contact <span>Me</span></h2>
-<div class="card">
-<ul>
-<li><b>Name:</b> Fatima Bibi</li>
-<li><b>Degree:</b> BS Artificial Intelligence, First Semester</li>
+<div class="card stat"><b>BSAI</b><span>Degree Program</span></div></div></section>
+<section id="a"><div class="label">DISCOVER MY WORLD</div><h2>About <span class="g">Me</span></h2>
+<div class="card"><p>Hi! I'm Fatima Bibi, a first semester student of BS Artificial Intelligence at Islamia University Bahawalpur, Rahim Yar Khan Campus. I am learning programming with Python and I am interested in how computers can learn and think like humans. My goal is to keep learning, step by step, and turn ideas into useful technology.</p></div>
+<pre>student = {"name":"Fatima Bibi","degree":"BS AI",
+"semester":1,"university":"IUB RYK Campus",
+"status":"always learning"}
+print(student["name"])</pre></section>
+<section><div class="label">MY LEARNING JOURNEY</div><h2>My <span class="g">Education</span></h2>
+<div class="tl"><div class="card"><h3>BS Artificial Intelligence</h3><p>Islamia University Bahawalpur, Rahim Yar Khan Campus<br>First Semester, currently enrolled</p></div>
+<div class="card"><h3>Currently Learning</h3><p>Python, computer fundamentals, calculus and basics of AI.</p></div></div></section>
+<section id="sub"><div class="label">COURSEWORK</div><h2>My <span class="g">Subjects</span></h2><div class="grid" id="subjects"></div></section>
+<section id="sk"><div class="label">WHAT I AM LEARNING</div><h2>My <span class="g">Skills</span></h2>
+<div class="sub">Technical Skills</div><div id="tech"></div>
+<div class="sub">Professional Skills</div><div id="prof"></div></section>
+<section id="pr"><div class="label">MY WORK</div><h2>My <span class="g">Projects</span></h2><div id="projects"></div></section>
+<section><div class="label">FUTURE</div><h2>My <span class="g">Goals</span></h2><div class="grid3" id="goals"></div></section>
+<section id="c"><div class="label">GET IN TOUCH</div><h2>Contact <span class="g">Me</span></h2>
+<div class="card"><ul>
+<li><b>Name:</b> Fatima Bibi</li><li><b>Degree:</b> BS Artificial Intelligence, First Semester</li>
 <li><b>University:</b> Islamia University Bahawalpur, Rahim Yar Khan Campus</li>
 <li><b>Location:</b> Rahim Yar Khan, Pakistan</li>
-<li><b>Email:</b> your-email@example.com</li>
 <li><b>GitHub:</b> <a class="link" href="https://github.com/fatimabibi76">github.com/fatimabibi76</a></li>
-<li><b>Website:</b> <a class="link" href="https://fatimabibi76.github.io">fatimabibi76.github.io</a></li>
-</ul>
-</div>
-</section>
-
-<footer>Fatima Bibi &bull; BS Artificial Intelligence &bull; Islamia University Bahawalpur, Rahim Yar Khan Campus</footer>
-<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
-
+<li><b>Website:</b> <a class="link" href="https://fatimabibi76.github.io">fatimabibi76.github.io</a></li></ul></div>
+<div class="card center"><h2>Thank <span class="g">You!</span></h2><p>Thank you for visiting my portfolio.</p>
+<a class="btn fill" href="https://github.com/fatimabibi76">MY GITHUB</a></div></section>
+<footer>Fatima Bibi &bull; BS Artificial Intelligence &bull; IUB Rahim Yar Khan Campus</footer>
 <script>
-const words=["BS Artificial Intelligence Student","Learning Python","Future AI Developer"];
-let w=0,i=0,del=false;
-function type(){
-  let word=words[w];
-  document.getElementById("typing").textContent=word.substring(0,i);
-  if(!del){i++;if(i>word.length){del=true;setTimeout(type,1300);return;}}
-  else{i--;if(i==0){del=false;w=(w+1)%words.length;}}
-  setTimeout(type,del?40:80);
-}
-type();
-
-window.onscroll=function(){
-  let h=document.documentElement;
-  let p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;
-  document.getElementById("progress").style.width=p+"%";
-  document.getElementById("topBtn").style.display=h.scrollTop>400?"block":"none";
-};
-
-let observer=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("show");}});
-});
-document.querySelectorAll(".reveal").forEach(function(el){observer.observe(el);});
-</script>
-</body>
-</html>
+let S=[["Fundamentals of Programming","Programming and problem solving using Python."],["ICT","Computer systems, technology and the internet."],["Calculus","The mathematics of change, a foundation for AI."],["Quantitative Reasoning","Numerical reasoning, logic and problem solving."],["Functional English","Academic reading, writing and communication."],["Psychology","How the human mind works, which inspires AI."]];
+subjects.innerHTML=S.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+let T=["Python Programming","HTML & CSS","GitHub","Computer Fundamentals","Video Editing"];
+tech.innerHTML=T.map(x=>`<div class="skill">${x}</div>`).join("");
+let P=["Problem Solving","Communication Skills","Creative Thinking","Learning & Adaptability","Urdu & English Communication"];
+prof.innerHTML=P.map(x=>`<div class="skill">${x}</div>`).join("");
+let PR=[["Personal Portfolio Website","A modern portfolio website published with GitHub Pages.","HTML CSS JavaScript"],["Python Basics","Basic Python programs using variables and print statements.","Python Logic"],["Video Editing","Basic video editing, trimming clips and arranging content.","Video Editing Content"]];
+projects.innerHTML=PR.map(x=>`<div class="card proj"><div class="pt"></div><div class="pb"><h3>${x[0]}</h3><p>${x[1]}</p><br>${x[2].split(" ").map(y=>`<span class="tag">${y}</span>`).join("")}</div></div>`).join("");
+let G=[["Strong Programming","Build a strong foundation in Python in my first year."],["Understand AI","Learn how artificial intelligence works, from the basics."],["AI Developer","Become an AI developer who builds useful technology."]];
+goals.innerHTML=G.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+let W=["BS Artificial Intelligence Student","Learning Python","Future AI Developer"],w=0,i=0,d=false;
+(function type(){let word=W[w];t.textContent=word.slice(0,i);
+if(!d){i++;if(i>word.length){d=true;return setTimeout(type,1300)}}else{i--;if(!i){d=false;w=(w+1)%3}}
+setTimeout(type,d?40:80)})();
+let c=s,x=c.getContext("2d"),st=[];
+function rs(){c.width=innerWidth;c.height=innerHeight;st=Array.from({length:150},()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.6+.3,v:Math.random()*.35+.05}))}
+rs();addEventListener("resize",rs);
+(function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle="#fff";
+st.forEach(o=>{x.beginPath();x.arc(o.x,o.y,o.r,0,7);x.fill();o.y+=o.v;if(o.y>c.height)o.y=0});
+requestAnimationFrame(draw)})();
+</script></body></html>
