@@ -84,6 +84,92 @@ let PR=[["Personal Portfolio Website","A modern portfolio website published with
 projects.innerHTML=PR.map(x=>`<div class="card proj"><div class="pt"></div><div class="pb"><h3>${x[0]}</h3><p>${x[1]}</p><br>${x[2].split(" ").map(y=>`<span class="tag">${y}</span>`).join("")}</div></div>`).join("");
 let G=[["Strong Programming","Build a strong foundation in Python in my first year."],["Understand AI","Learn how artificial intelligence works, from the basics."],["AI Developer","Become an AI developer who builds useful technology."]];
 goals.innerHTML=G.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+let W=<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatima Bibi | BS AI</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}html{scroll-behavior:smooth}
+body{background:#050505;color:#fff;line-height:1.7;overflow-x:hidden}#s{position:fixed;inset:0;z-index:-1}
+nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,.92);padding:15px;display:flex;justify-content:space-between;z-index:9}
+nav b span{color:#00e5ff}nav a{color:#ccc;text-decoration:none;margin-left:9px;font-size:12px}
+section{padding:60px 20px 20px;max-width:900px;margin:auto}.hero{text-align:center;padding-top:120px}
+.badge{border:1px solid #00e5ff;color:#00e5ff;padding:6px 14px;border-radius:30px;font-size:11px;letter-spacing:2px}
+h1{font-size:45px;line-height:1.15;margin-top:20px}.g{background:linear-gradient(90deg,#00e5ff,#448aff,#7c4dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#t{color:#00e5ff;font-size:19px;min-height:32px;margin:12px}.hero p{color:#bbb;max-width:600px;margin:auto}
+.btn{display:inline-block;margin:22px 5px 0;padding:13px 26px;border:1px solid #00e5ff;color:#00e5ff;text-decoration:none;border-radius:30px}
+.fill{background:linear-gradient(90deg,#00b0ff,#7c4dff);color:#fff;border:none;font-weight:bold}
+.pill{display:inline-block;border:1px solid #263238;padding:9px 15px;border-radius:30px;margin:5px;font-size:14px}
+.orbit{position:relative;width:225px;height:225px;margin:38px auto 8px}
+.ring{position:absolute;inset:0;border:1px dashed #37474f;border-radius:50%;animation:spin 24s linear infinite}
+.r2{inset:32px;animation-duration:15s;animation-direction:reverse}
+.planet{position:absolute;left:50%;top:50%;width:100px;height:100px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 32% 30%,#80d8ff,#2979ff 55%,#311b92);box-shadow:0 0 45px #2979ff}
+.moon{position:absolute;width:16px;height:16px;border-radius:50%;background:#7c4dff;top:6px;left:50%}
+.m2{width:11px;height:11px;background:#00e5ff;top:auto;bottom:20px;left:16px}
+@keyframes spin{to{transform:rotate(360deg)}}.q{color:#90caf9;font-style:italic}
+.label{color:#00e5ff;font-size:12px;letter-spacing:3px;text-align:center}
+h2{font-size:31px;text-align:center;margin:6px 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px}
+.card{background:rgba(255,255,255,.045);border:1px solid #20303a;border-radius:18px;padding:22px;margin-bottom:15px}
+.card:hover{border-color:#00e5ff}.card h3{color:#00e5ff}.card p{color:#bbb;font-size:15px}
+.stat{text-align:center}.stat b{font-size:29px;color:#00e5ff;display:block}.stat span{color:#aaa;font-size:14px}
+pre{background:#000;border:1px solid #00e5ff;border-radius:16px;padding:18px;overflow-x:auto;color:#b3e5fc;font-size:14px}
+.tl{border-left:2px solid #263238;margin-left:8px;padding-left:24px}.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-33px;top:27px;width:14px;height:14px;border-radius:50%;background:#00e5ff}
+.skill{text-align:center;border:1px solid #20303a;border-radius:16px;padding:15px;margin-bottom:11px}
+.sub{text-align:center;color:#00e5ff;font-size:18px;margin:20px 0 13px}
+.proj{padding:0;overflow:hidden}.pt{height:95px;background:linear-gradient(120deg,#00b0ff,#7c4dff)}.pb{padding:20px}
+.tag{border:1px solid #37474f;color:#b3e5fc;padding:4px 12px;border-radius:20px;font-size:13px;margin-right:5px}
+li{padding:10px 0;border-bottom:1px solid #1c1c1c;list-style:none;color:#ddd}.link{color:#00e5ff;text-decoration:none}
+.center{text-align:center}footer{text-align:center;padding:30px;color:#777;border-top:1px solid #1c1c1c}
+@media(max-width:650px){.grid,.grid3{grid-template-columns:1fr}h1{font-size:36px}nav a{margin-left:6px;font-size:11px}}
+</style></head><body><canvas id="s"></canvas>
+<nav><b>FATIMA<span>.BIBI</span></b><div><a href="#a">About</a><a href="#sub">Subjects</a><a href="#sk">Skills</a><a href="#pr">Projects</a><a href="#c">Contact</a></div></nav>
+<section class="hero"><span class="badge">BS ARTIFICIAL INTELLIGENCE &bull; FIRST SEMESTER</span>
+<h1>Hello, I'm<br><span class="g">Fatima Bibi</span></h1><div id="t"></div>
+<p>A BS Artificial Intelligence student who enjoys learning how computers can think, learn and solve problems.</p>
+<a class="btn fill" href="#pr">Explore My Work</a><a class="btn" href="#c">Contact Me</a>
+<div style="margin-top:24px"><span class="pill">BS AI Student</span><span class="pill">Islamia University Bahawalpur</span><span class="pill">Rahim Yar Khan Campus</span><span class="pill">Rahim Yar Khan, Pakistan</span></div>
+<div class="orbit"><div class="ring"><div class="moon"></div></div><div class="ring r2"><div class="moon m2"></div></div><div class="planet"></div></div>
+<p class="q">"Learning today, building intelligent technology tomorrow."</p></section>
+<section><div class="grid3">
+<div class="card stat"><b>1st</b><span>Semester</span></div>
+<div class="card stat"><b>6</b><span>Subjects</span></div>
+<div class="card stat"><b>BSAI</b><span>Degree Program</span></div></div></section>
+<section id="a"><div class="label">DISCOVER MY WORLD</div><h2>About <span class="g">Me</span></h2>
+<div class="card"><p>Hi! I'm Fatima Bibi, a first semester student of BS Artificial Intelligence at Islamia University Bahawalpur, Rahim Yar Khan Campus. I am learning programming with Python and I am interested in how computers can learn and think like humans. My goal is to keep learning, step by step, and turn ideas into useful technology.</p></div>
+<pre>student = {"name":"Fatima Bibi","degree":"BS AI",
+"semester":1,"university":"IUB RYK Campus",
+"status":"always learning"}
+print(student["name"])</pre></section>
+<section><div class="label">MY LEARNING JOURNEY</div><h2>My <span class="g">Education</span></h2>
+<div class="tl"><div class="card"><h3>BS Artificial Intelligence</h3><p>Islamia University Bahawalpur, Rahim Yar Khan Campus<br>First Semester, currently enrolled</p></div>
+<div class="card"><h3>Currently Learning</h3><p>Python, computer fundamentals, calculus and basics of AI.</p></div></div></section>
+<section id="sub"><div class="label">COURSEWORK</div><h2>My <span class="g">Subjects</span></h2><div class="grid" id="subjects"></div></section>
+<section id="sk"><div class="label">WHAT I AM LEARNING</div><h2>My <span class="g">Skills</span></h2>
+<div class="sub">Technical Skills</div><div id="tech"></div>
+<div class="sub">Professional Skills</div><div id="prof"></div></section>
+<section id="pr"><div class="label">MY WORK</div><h2>My <span class="g">Projects</span></h2><div id="projects"></div></section>
+<section><div class="label">FUTURE</div><h2>My <span class="g">Goals</span></h2><div class="grid3" id="goals"></div></section>
+<section id="c"><div class="label">GET IN TOUCH</div><h2>Contact <span class="g">Me</span></h2>
+<div class="card"><ul>
+<li><b>Name:</b> Fatima Bibi</li><li><b>Degree:</b> BS Artificial Intelligence, First Semester</li>
+<li><b>University:</b> Islamia University Bahawalpur, Rahim Yar Khan Campus</li>
+<li><b>Location:</b> Rahim Yar Khan, Pakistan</li>
+<li><b>GitHub:</b> <a class="link" href="https://github.com/fatimabibi76">github.com/fatimabibi76</a></li>
+<li><b>Website:</b> <a class="link" href="https://fatimabibi76.github.io">fatimabibi76.github.io</a></li></ul></div>
+<div class="card center"><h2>Thank <span class="g">You!</span></h2><p>Thank you for visiting my portfolio.</p>
+<a class="btn fill" href="https://github.com/fatimabibi76">MY GITHUB</a></div></section>
+<footer>Fatima Bibi &bull; BS Artificial Intelligence &bull; IUB Rahim Yar Khan Campus</footer>
+<script>
+let S=[["Fundamentals of Programming","Programming and problem solving using Python."],["ICT","Computer systems, technology and the internet."],["Calculus","The mathematics of change, a foundation for AI."],["Quantitative Reasoning","Numerical reasoning, logic and problem solving."],["Functional English","Academic reading, writing and communication."],["Psychology","How the human mind works, which inspires AI."]];
+subjects.innerHTML=S.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+let T=["Python Programming","HTML & CSS","GitHub","Computer Fundamentals","Video Editing"];
+tech.innerHTML=T.map(x=>`<div class="skill">${x}</div>`).join("");
+let P=["Problem Solving","Communication Skills","Creative Thinking","Learning & Adaptability","Urdu & English Communication"];
+prof.innerHTML=P.map(x=>`<div class="skill">${x}</div>`).join("");
+let PR=[["Personal Portfolio Website","A modern portfolio website published with GitHub Pages.","HTML CSS JavaScript"],["Python Basics","Basic Python programs using variables and print statements.","Python Logic"],["Video Editing","Basic video editing, trimming clips and arranging content.","Video Editing Content"]];
+projects.innerHTML=PR.map(x=>`<div class="card proj"><div class="pt"></div><div class="pb"><h3>${x[0]}</h3><p>${x[1]}</p><br>${x[2].split(" ").map(y=>`<span class="tag">${y}</span>`).join("")}</div></div>`).join("");
+let G=[["Strong Programming","Build a strong foundation in Python in my first year."],["Understand AI","Learn how artificial intelligence works, from the basics."],["AI Developer","Become an AI developer who builds useful technology."]];
+goals.innerHTML=G.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
 let W=["BS Artificial Intelligence Student","Learning Python","Future AI Developer"],w=0,i=0,d=false;
 (function type(){let word=W[w];t.textContent=word.slice(0,i);
 if(!d){i++;if(i>word.length){d=true;return setTimeout(type,1300)}}else{i--;if(!i){d=false;w=(w+1)%3}}
